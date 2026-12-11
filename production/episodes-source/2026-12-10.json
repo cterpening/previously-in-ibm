@@ -1,0 +1,44 @@
+{
+  "show": "Previously in IBM",
+  "title": "IBM Cloud opens more database migration regions",
+  "period": "December 10, 2026 Eastern",
+  "chapters": [
+    [
+      "Headlines",
+      "Previously in IBM, for December 10. More IBM Cloud regions can now migrate managed databases from Classic to VPC, and IBM published a Kubernetes control-plane fix pack. This independent briefing uses AI-generated narration."
+    ],
+    [
+      "Database migration",
+      "IBM says Gen 1 to Gen 2 migration is now available in Sydney, Osaka, Tokyo, Toronto, Madrid, and London, in addition to Washington, Dallas, and São Paulo. This is migration availability for Cloud Databases services, not a requirement to move today. If one of those regions was blocking you, review the migration method for your database engine, check application connectivity and backup coverage, and rehearse the cutover with a test workload."
+    ],
+    [
+      "Kubernetes fix pack",
+      "IBM Cloud Kubernetes Service lists control-plane fix pack 1.36.6_1543 on December 10. IBM says control-plane patch updates apply automatically. Check your cluster’s reported version, then verify that a representative workload schedules and that storage mounts and cluster DNS still work. Worker patch tracking is separate."
+    ],
+    [
+      "One More Byte",
+      "A migration checklist is basically a moving box marked kitchen. Useful, as long as you know what you actually put in it."
+    ]
+  ],
+  "sources": [
+    [
+      "IBM Cloud: Cloud Databases Gen 2 migration regions",
+      "https://cloud.ibm.com/docs/cloud-databases-gen2?topic=cloud-databases-gen2-databases-relnotes"
+    ],
+    [
+      "IBM Cloud: Kubernetes 1.36 control-plane change log",
+      "https://cloud.ibm.com/docs/containers?topic=containers-changelog_136"
+    ]
+  ],
+  "say": {
+    "1543": "one five four three",
+    "IBM": "I-B-M",
+    "VPC": "V-P-C"
+  },
+  "published": "2026-12-11",
+  "summary": "IBM Cloud opens more database migration regions.",
+  "highlights": [
+    "Database migration",
+    "Kubernetes fix pack"
+  ]
+}
