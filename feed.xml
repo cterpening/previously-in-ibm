@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Previously in IBM</title>
+    <link>https://cterpening.github.io/previously-in-ibm/</link>
+    <atom:link href="https://cterpening.github.io/previously-in-ibm/feed.xml" rel="self" type="application/rss+xml" />
+    <description>An independent short briefing. News and product changes across IBM Cloud, watsonx, and the wider IBM ecosystem. Narration is AI-generated.</description>
+    <language>en-us</language>
+    <itunes:author>Previously in IBM</itunes:author>
+    <itunes:owner>
+      <itunes:name>Previously in IBM</itunes:name>
+      <itunes:email>PreviouslyInPodcasts@hotmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://cterpening.github.io/previously-in-ibm/artwork/show-cover.jpg" />
+    <itunes:category text="Technology" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>IBM Cloud updates its Istio and Object CSI add-ons</title>
+      <link>https://cterpening.github.io/previously-in-ibm/episodes/2026-12-11/</link>
+      <description>December 11, 2026 coverage: IBM Cloud updates its Istio and Object CSI add-ons. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-ibm/episodes/2026-12-11/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-ibm/episodes/2026-12-11/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:11:33 +0000</pubDate>
+      <itunes:duration>00:01:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-ibm/previously-in-ibm-2026-12-11.mp3" length="1092881" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>IBM Cloud opens more database migration regions</title>
+      <link>https://cterpening.github.io/previously-in-ibm/episodes/2026-12-10/</link>
+      <description>December 10, 2026 coverage: IBM Cloud opens more database migration regions. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-ibm/episodes/2026-12-10/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-ibm/episodes/2026-12-10/</guid>
+      <pubDate>Fri, 11 Dec 2026 11:06:11 +0000</pubDate>
+      <itunes:duration>00:01:25</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-ibm/previously-in-ibm-2026-12-10.mp3" length="1017327" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Test the cutover before you close the door</title>
+      <link>https://cterpening.github.io/previously-in-ibm/episodes/2026-12-09/</link>
+      <description>December 9, 2026 coverage: An identity cutover with a rollback window, larger IBM Cloud reservations, and a new IBM and AWS collaboration. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-ibm/episodes/2026-12-09/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-ibm/episodes/2026-12-09/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:44:54 +0000</pubDate>
+      <itunes:duration>00:02:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-ibm/previously-in-ibm-2026-12-09.mp3" length="1977372" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>What changes when a string becomes a date?</title>
+      <link>https://cterpening.github.io/previously-in-ibm/episodes/2026-12-01/</link>
+      <description>December 1, 2026 coverage: IBM details new Db2 12.1.6 options for online schema changes, stricter access control, and Iceberg query optimization. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-ibm/episodes/2026-12-01/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-ibm/episodes/2026-12-01/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:44:54 +0000</pubDate>
+      <itunes:duration>00:02:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-ibm/previously-in-ibm-2026-12-01.mp3" length="1492666" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
