@@ -17,8 +17,8 @@
     <itunes:type>episodic</itunes:type>
     <item>
       <title>IBM Cloud updates its Istio and Object CSI add-ons</title>
-      <link>https://cterpening.github.io/previously-in-ibm/episodes/2026-12-11/</link>
-      <description>December 11, 2026 coverage: IBM Cloud updates its Istio and Object CSI add-ons. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-ibm/episodes/2026-12-11/</description>
+      <link>https://ibm.previouslyinpodcasts.com/episodes/2026-12-11/</link>
+      <description>&lt;p&gt;December 11, 2026 coverage: IBM Cloud updates its Istio and Object CSI add-ons. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ibm.previouslyinpodcasts.com/episodes/2026-12-11/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://cloud.ibm.com/docs/containers?topic=containers-containers-relnotes&quot;&gt;IBM Cloud Kubernetes Service: December 11 add-on notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cloud.ibm.com/docs/containers?topic=containers-cl-add-ons-istio&quot;&gt;IBM Cloud: managed Istio versions and compatibility&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-ibm/episodes/2026-12-11/</guid>
       <pubDate>Sat, 12 Dec 2026 08:11:33 +0000</pubDate>
       <itunes:duration>00:01:31</itunes:duration>
@@ -27,8 +27,8 @@
     </item>
     <item>
       <title>IBM Cloud opens more database migration regions</title>
-      <link>https://cterpening.github.io/previously-in-ibm/episodes/2026-12-10/</link>
-      <description>December 10, 2026 coverage: IBM Cloud opens more database migration regions. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-ibm/episodes/2026-12-10/</description>
+      <link>https://ibm.previouslyinpodcasts.com/episodes/2026-12-10/</link>
+      <description>&lt;p&gt;December 10, 2026 coverage: IBM Cloud opens more database migration regions. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ibm.previouslyinpodcasts.com/episodes/2026-12-10/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://cloud.ibm.com/docs/cloud-databases-gen2?topic=cloud-databases-gen2-databases-relnotes&quot;&gt;IBM Cloud: Cloud Databases Gen 2 migration regions&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cloud.ibm.com/docs/containers?topic=containers-changelog_136&quot;&gt;IBM Cloud: Kubernetes 1.36 control-plane change log&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-ibm/episodes/2026-12-10/</guid>
       <pubDate>Fri, 11 Dec 2026 11:06:11 +0000</pubDate>
       <itunes:duration>00:01:25</itunes:duration>
@@ -37,8 +37,8 @@
     </item>
     <item>
       <title>Test the cutover before you close the door</title>
-      <link>https://cterpening.github.io/previously-in-ibm/episodes/2026-12-09/</link>
-      <description>December 9, 2026 coverage: An identity cutover with a rollback window, larger IBM Cloud reservations, and a new IBM and AWS collaboration. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-ibm/episodes/2026-12-09/</description>
+      <link>https://ibm.previouslyinpodcasts.com/episodes/2026-12-09/</link>
+      <description>&lt;p&gt;December 9, 2026 coverage: An identity cutover with a rollback window, larger IBM Cloud reservations, and a new IBM and AWS collaboration. Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ibm.previouslyinpodcasts.com/episodes/2026-12-09/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://cloud.ibm.com/docs/overview/whats-new?topic=overview-whatsnew&quot;&gt;IBM Cloud: December 3 identity migration release note&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cloud.ibm.com/docs/iam?topic=iam-ibm-idp-integration&quot;&gt;IBM Cloud: SAML migration and rollback documentation&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cloud.ibm.com/docs/vpc?topic=vpc-release-notes&quot;&gt;IBM Cloud: December 8 Flex reservation release note&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://newsroom.ibm.com/2026-12-09-ibm-and-aws-launch-new-transformation-group-to-help-enterprises-scale-certified-ai-agents-and-prepare-for-quantum-risks&quot;&gt;IBM Newsroom: IBM and AWS Transformation Group announcement&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://computerhistory.org/sri-mouse-mn052024/&quot;&gt;Computer History Museum: Engelbart’s December 9, 1968 demonstration and archival footage&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-ibm/episodes/2026-12-09/</guid>
       <pubDate>Thu, 10 Dec 2026 13:44:54 +0000</pubDate>
       <itunes:duration>00:02:45</itunes:duration>
@@ -47,8 +47,8 @@
     </item>
     <item>
       <title>What changes when a string becomes a date?</title>
-      <link>https://cterpening.github.io/previously-in-ibm/episodes/2026-12-01/</link>
-      <description>December 1, 2026 coverage: IBM details new Db2 12.1.6 options for online schema changes, stricter access control, and Iceberg query optimization. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-ibm/episodes/2026-12-01/</description>
+      <link>https://ibm.previouslyinpodcasts.com/episodes/2026-12-01/</link>
+      <description>&lt;p&gt;December 1, 2026 coverage: IBM details new Db2 12.1.6 options for online schema changes, stricter access control, and Iceberg query optimization. Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ibm.previouslyinpodcasts.com/episodes/2026-12-01/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.ibm.com/new/announcements/ibm-db2-12-1-6-smarter-queries-self-healing-clusters-and-stronger-security-for-the-ai-era&quot;&gt;IBM: December 1 Db2 12.1.6 feature announcement and scope&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.ibm.com/support/pages/db2-version-121-mod-6-fix-pack-0-linux-unix-and-windows&quot;&gt;IBM Support: Db2 12.1.6 for Linux, UNIX, and Windows download information&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.ibm.com/history/ramac&quot;&gt;IBM History: the IBM 305 RAMAC&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.redbooks.ibm.com/redbooks/pdfs/sg247316.pdf#page=81&quot;&gt;IBM Redbooks: RAMAC’s 5-megabyte storage&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-ibm/episodes/2026-12-01/</guid>
       <pubDate>Thu, 10 Dec 2026 13:44:54 +0000</pubDate>
       <itunes:duration>00:02:04</itunes:duration>
