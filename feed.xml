@@ -17,6 +17,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>IBM adds Granite Docling V2 Flash to watsonx document conversion</title>
+  <link>https://ibm.previouslyinpodcasts.com/episodes/2026-12-14/</link>
+  <description>&lt;p&gt;IBM announced availability in Docling for watsonx SaaS and Software. Test complex document layouts and extraction quality with representative files.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://ibm.previouslyinpodcasts.com/episodes/2026-12-14/"&gt;https://ibm.previouslyinpodcasts.com/episodes/2026-12-14/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;IBM: Granite Docling V2 Flash in Docling for watsonx - &lt;a href="https://www.ibm.com/new/announcements/docling-for-ibm-watsonx-is-now-faster-and-more-accurate-with-granite-docling-v2-flash-models"&gt;https://www.ibm.com/new/announcements/docling-for-ibm-watsonx-is-now-faster-and-more-accurate-with-granite-docling-v2-flash-models&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://cterpening.github.io/previously-in-ibm/episodes/2026-12-14/</guid>
+  <pubDate>Tue, 15 Dec 2026 08:16:47 +0000</pubDate>
+  <itunes:duration>00:01:15</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://cterpening.github.io/previously-in-ibm/previously-in-ibm-2026-12-14.mp3" length="895652" type="audio/mpeg" />
+</item>
+    <item>
       <title>IBM Cloud updates its Istio and Object CSI add-ons</title>
       <link>https://ibm.previouslyinpodcasts.com/episodes/2026-12-11/</link>
       <description>&lt;p&gt;December 11, 2026 coverage: IBM Cloud updates its Istio and Object CSI add-ons. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://ibm.previouslyinpodcasts.com/episodes/2026-12-11/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://cloud.ibm.com/docs/containers?topic=containers-containers-relnotes&quot;&gt;IBM Cloud Kubernetes Service: December 11 add-on notes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://cloud.ibm.com/docs/containers?topic=containers-cl-add-ons-istio&quot;&gt;IBM Cloud: managed Istio versions and compatibility&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
