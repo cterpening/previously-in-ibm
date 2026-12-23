@@ -16,6 +16,7 @@
     <itunes:category text="Technology" />
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item><title>IBM adds an AI first pass to compliance evidence reviews</title><link>https://ibm.previouslyinpodcasts.com/episodes/2026-12-22/</link><description>&lt;p&gt;IBM announced advisory AI screening in watsonx.governance. Compliance officers keep final approval and can review the evidence alongside the recommendation. AI-generated narration.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://ibm.previouslyinpodcasts.com/episodes/2026-12-22/"&gt;https://ibm.previouslyinpodcasts.com/episodes/2026-12-22/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;IBM announcement - &lt;a href="https://www.ibm.com/new/announcements/compliance-at-the-speed-of-ai-ai-enabled-recommendations-in-watsonx-governance"&gt;https://www.ibm.com/new/announcements/compliance-at-the-speed-of-ai-ai-enabled-recommendations-in-watsonx-governance&lt;/a&gt;&lt;/p&gt;</description><guid isPermaLink="true">https://cterpening.github.io/previously-in-ibm/episodes/2026-12-22/</guid><pubDate>Wed, 23 Dec 2026 08:01:43 +0000</pubDate><itunes:duration>00:01:31</itunes:duration><itunes:explicit>false</itunes:explicit><enclosure url="https://cterpening.github.io/previously-in-ibm/previously-in-ibm-2026-12-22.mp3" length="726262" type="audio/mpeg" /></item>
     <item>
   <title>IBM Engineering AI Hub expands requirements review to DOORS</title>
   <link>https://ibm.previouslyinpodcasts.com/episodes/2026-12-16/</link>
